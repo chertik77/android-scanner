@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SkyScanner-jobsimulation</string>
+    <string name="flight_card_text">Your flight number: AA4729</string>
+    <string name="departure_card_airport">Your departure airport code: DXB</string>
+    <string name="departure_card_time">Your departure time: 17:38</string>
+    <string name="arrival_card_airport">Your arrival airport code: SIN</string>
+    <string name="arrival_card_time">Your arrival time: 10:56</string>
+</resources>
